@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кофе&Точка - Главная</title>
+    <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="ЛОГОТИП.png" alt="Логотип" width="40"> 
+            <span>Кофе&Точка</span>
+        </div>
+        <button class="burger-btn" id="burgerBtn" aria-label="Меню">☰</button>
+        <nav class="nav">
+            <a href="index.html">Главная</a>
+            <a href="menu.html">Меню</a>
+            <a href="actions.html">Акции</a>
+            <a href="news.html">Новости</a>
+            <a href="about.html">О нас</a>
+            <a href="delivery.html">Доставка</a>
+            <a href="booking.html">Бронь</a>
+            <a href="reviews.html">Отзывы</a>
+            <a href="contacts.html">Контакты</a>
+        </nav>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Поиск по меню...">
+        </div>
+    </header>
+
+    <!-- БАННЕР С ФОНОВЫМ ФОТО -->
+    <section class="hero">
+        <h1>Кофе, который согревает</h1>
+        <p>Свежая обжарка, уютная атмосфера и любимые напитки каждый день</p>
+        <a href="menu.html" class="btn">Смотреть меню</a>
+    </section>
+
+        <!-- БЫСТРЫЙ ЗАКАЗ -->
+    <section class="quick-order-section">
+        <div class="quick-order-inner">
+            <div class="quick-order-form-wrap">
+                <h2>Быстрый заказ</h2>
+                <p>Выберите напиток или десерт — мы перезвоним и подтвердим заказ</p>
+                <form id="quickOrderForm">
+                    <select id="quickDrink" required>
+                        <option value="">Выберите из меню</option>
+                        <optgroup label="Напитки">
+                            <option value="Капучино">Капучино — 150 руб.</option>
+                            <option value="Мокко">Мокко — 200 руб.</option>
+                            <option value="Карамельный раф">Карамельный раф — 250 руб.</option>
+                            <option value="Эспрессо">Эспрессо — 200 руб.</option>
+                            <option value="Американо">Американо — 280 руб.</option>
+                        </optgroup>
+                        <optgroup label="Десерты">
+                            <option value="Чизкейк">Чизкейк — 250 руб.</option>
+                            <option value="Трайфл">Трайфл — 300 руб.</option>
+                            <option value="Эклеры">Эклеры — 350 руб.</option>
+                        </optgroup>
+                    </select>
+                    <input type="text" id="quickName" placeholder="Ваше имя" required>
+                    <input type="tel" id="quickPhone" placeholder="Телефон" required>
+                    <button type="submit" class="btn">Заказать</button>
+                </form>
+            </div>
+            <div class="quick-order-image">
+                <img src="БЫСТРЫЙ ЗАКАЗ.webp" alt="Кофе">
+            </div>
+        </div>
+    </section>
+
+    <!-- ПОЧЕМУ МЫ -->
+    <section class="why-us">
+        <h2>Почему мы?</h2>
+        <div class="why-grid">
+            <div class="why-item">
+                <div class="why-icon"></div>
+                <h3>Свежая обжарка</h3>
+                <p>Обжариваем зерна каждую неделю</p>
+            </div>
+            <div class="why-item">
+                <div class="why-icon"></div>
+                <h3>Уютное место</h3>
+                <p>Мягкие кресла и приятная музыка</p>
+            </div>
+            <div class="why-item">
+                <div class="why-icon"></div>
+                <h3>Опытные бариста</h3>
+                <p>Приготовим идеальный напиток</p>
+            </div>
+            <div class="why-item">
+                <div class="why-icon"></div>
+                <h3>Натуральные ингредиенты</h3>
+                <p>Только качественные продукты</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ХИТЫ ПРОДАЖ (СЛАЙДЕР) -->
+    <section class="popular">
+        <h2>Хиты продаж</h2>
+        <div class="slider-wrapper">
+            <button class="slider-arrow left" id="slideLeft">‹</button>
+            <div class="cards-container slider-track" id="sliderTrack">
+
+               <div class="card">
+                <img src="КАПУЧИНО.webp" alt="Капучино" style="transform: scale(0.85);">
+                <h3>Капучино</h3>
+                <p>150 руб.</p>
+                </div>
+
+                <div class="card">
+                    <img src="ЛАТТЕ.webp" alt="Латте">
+                    <h3>Латте</h3>
+                    <p>180 руб.</p>
+                </div>
+                <div class="card">
+                    <img src="ФЛЭТ УАЙТ.webp" alt="Флэт Уайт">
+                    <h3>Флэт Уайт</h3>
+                    <p>200 руб.</p>
+                </div>
+                <div class="card">
+                    <img src="КРУАССАН.webp" alt="Круассан">
+                    <h3>Круассан</h3>
+                    <p>120 руб.</p>
+                </div>
+                <div class="card">
+                    <img src="ПОНЧИК.webp" alt="Пончик">
+                    <h3>Пончик</h3>
+                    <p>100 руб.</p>
+                </div>
+                <div class="card">
+                    <img src="РУЛЕТ.webp" alt="Рулет">
+                    <h3>Рулет</h3>
+                    <p>220 руб.</p>
+                </div>
+            </div>
+            <button class="slider-arrow right" id="slideRight">›</button>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-info">
+            <p>г. Уфа, ул. Свердлова 51</p>
+            <p>+7 917 478 15 26</p>
+        </div>
+        <div class="footer-social">
+            <a href="#" class="social-link vk">VK</a>
+            <a href="#" class="social-link tg">TG</a>
+            <a href="#"><img src="ИНСТА.webp" alt="Инстаграм" class="social-icon"></a>
+        </div>
+    </footer>
+
+    <!-- ЧАТ-БОТ -->
+    <div class="chat-bot">
+        <button class="chat-btn" id="chatBtn">💬</button>
+        <div class="chat-window" id="chatWindow">
+            <div class="chat-header">Кофе&Точка <span id="closeChat" style="float:right; cursor:pointer;">✕</span></div>
+            <div class="chat-body" id="chatBody">
+                <div class="quick-replies">
+                <button type="button" onclick="sendQuickReply('меню')">Меню</button>
+                <button type="button" onclick="sendQuickReply('бронь')">Бронь</button>
+                <button type="button" onclick="sendQuickReply('адрес')">Адрес</button>
+            </div>
+                <div class="bot-msg">Здравствуйте! Я виртуальный помощник кофейни. Спросите меня про меню, бронь, доставку или адрес.</div>
+            </div>
+            <div class="chat-input-box">
+                <input type="text" id="chatInput" placeholder="Напишите сообщение...">
+                <button id="chatSend">➤</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

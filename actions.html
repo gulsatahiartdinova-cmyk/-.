@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кофе&Точка - Акции</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="ЛОГОТИП.png" alt="Логотип" width="40"> 
+            <span>Кофе&Точка</span>
+        </div>
+        <button class="burger-btn" id="burgerBtn" aria-label="Меню">☰</button>
+        <nav class="nav">
+            <a href="index.html">Главная</a>
+            <a href="menu.html">Меню</a>
+            <a href="actions.html">Акции</a>
+            <a href="news.html">Новости</a>
+            <a href="about.html">О нас</a>
+            <a href="delivery.html">Доставка</a>
+            <a href="booking.html">Бронь</a>
+            <a href="reviews.html">Отзывы</a>
+            <a href="contacts.html">Контакты</a>
+        </nav>
+    </header>
+
+    <section class="menu-section">
+        <h1>Наши акции</h1>
+        <div class="cards-container">
+            <!-- Карточка 1: Счастливые часы -->
+            <div class="card">
+                <img src="СЧАСТЛИВЫЕ ЧАСЫ.png" alt="Счастливые часы" style="height: 180px;">
+                <div class="card-content">
+                    <h3 class="card-title">Счастливые часы</h3>
+                    <p class="card-desc">Каждый будний день с 15:00 до 18:00 скидка 20% на все напитки.</p>
+                </div>
+                <a href="menu.html" class="btn small-btn">Воспользоваться</a>
+            </div>
+
+            <!-- Карточка 2: Комбо (по центру) -->
+            <div class="card">
+                <img src="КОФЕ И КРУАССААН.png" alt="Комбо" style="height: 180px;">
+                <div class="card-content">
+                    <h3 class="card-title">Комбо «Бодрое утро»</h3>
+                    <p class="card-desc">Любой кофе + свежий круассан. Идеальное начало дня!</p>
+                    <p class="card-price"><strong>200 руб.</strong></p>
+                </div>
+                <a href="menu.html" class="btn small-btn">Заказать комбо</a>
+            </div>
+
+            <!-- Карточка 3: Сладкий вечер -->
+            <div class="card">
+                <img src="СЛАДКИЙ ВЕЧЕР.png" alt="Сладкий вечер" style="height: 180px;">
+                <div class="card-content">
+                    <h3 class="card-title">Сладкий вечер</h3>
+                    <p class="card-desc">При заказе двух напитков после 18:00 — скидка 30% на любой десерт.</p>
+                </div>
+                <a href="contacts.html" class="btn small-btn">Узнать детали</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-info">
+            <p>г. Уфа, ул. Свердлова 51</p>
+            <p>+7 917 478 15 26</p>
+        </div>
+        <div class="footer-social">
+            <a href="#" class="social-link vk">VK</a>
+            <a href="#" class="social-link tg">TG</a>
+            <a href="#"><img src="ИНСТА.webp" alt="Инстаграм" class="social-icon"></a>
+        </div>
+    </footer>
+
+    <!-- ЧАТ-БОТ -->
+    <div class="chat-bot">
+        <button class="chat-btn" id="chatBtn">💬</button>
+        <div class="chat-window" id="chatWindow">
+            <div class="chat-header">Кофе&Точка <span id="closeChat" style="float:right; cursor:pointer;">✕</span></div>
+            <div class="chat-body" id="chatBody">
+                <div class="quick-replies">
+                <button type="button" onclick="sendQuickReply('меню')">Меню</button>
+                <button type="button" onclick="sendQuickReply('бронь')">Бронь</button>
+                <button type="button" onclick="sendQuickReply('адрес')">Адрес</button>
+            </div>
+                <div class="bot-msg">Здравствуйте! Я виртуальный помощник кофейни. Спросите меня про меню, бронь, доставку или адрес.</div>
+            </div>
+            <div class="chat-input-box">
+                <input type="text" id="chatInput" placeholder="Напишите сообщение...">
+                <button id="chatSend">➤</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

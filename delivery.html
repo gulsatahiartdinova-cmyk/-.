@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кофе&Точка - Доставка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="ЛОГОТИП.png" alt="Логотип" width="40"> 
+            <span>Кофе&Точка</span>
+        </div>
+        <button class="burger-btn" id="burgerBtn" aria-label="Меню">☰</button>
+               <nav class="nav">
+            <a href="index.html">Главная</a>
+            <a href="menu.html">Меню</a>
+            <a href="actions.html">Акции</a>
+            <a href="news.html">Новости</a>
+            <a href="about.html">О нас</a>
+            <a href="delivery.html">Доставка</a>
+            <a href="booking.html">Бронь</a>
+            <a href="reviews.html">Отзывы</a>
+            <a href="contacts.html">Контакты</a>
+        </nav>
+    </header>
+
+    <section class="contacts-section">
+        <h1>Доставка кофе</h1>
+        <div class="contact-info-block">
+            <div class="contact-details">
+                <h2>Условия доставки:</h2>
+                <p>Доставляем по г. Уфа в течение 30 минут</p>
+                <p>Бесплатная доставка от 500 руб.</p>
+                <p>Время работы доставки: пн-сб с 09:00 до 21:00</p>
+
+                <h2>Оформить заказ:</h2>
+                <form id="deliveryForm">
+                    <input type="text" id="delName" placeholder="Ваше имя" required>
+                    <input type="tel" id="delPhone" placeholder="Телефон" required>
+                    <input type="text" id="delAddress" placeholder="Адрес доставки" required>
+                    <textarea id="delOrder" placeholder="Что заказать?" rows="3"></textarea>
+                    <button type="submit" class="btn submit-btn">Заказать доставку</button>
+                </form>
+            </div>
+            <div class="contact-map">
+               <img src="ДОСТАВКА 2.jpg" style="width: 100%; height: 520px; object-fit: cover; border-radius: 24px;" alt="Доставка кофе">
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-info">
+            <p>г. Уфа, ул. Свердлова 51</p>
+            <p>+7 917 478 15 26</p>
+        </div>
+        <div class="footer-social">
+            <a href="#" class="social-link vk">VK</a>
+            <a href="#" class="social-link tg">TG</a>
+            <a href="#"><img src="ИНСТА.webp" alt="Инстаграм" class="social-icon"></a>
+        </div>
+    </footer>
+
+       <!-- ЧАТ-БОТ -->
+    <div class="chat-bot">
+        <button class="chat-btn" id="chatBtn">💬</button>
+        <div class="chat-window" id="chatWindow">
+            <div class="chat-header">Кофе&Точка <span id="closeChat" style="float:right; cursor:pointer;">✕</span></div>
+            <div class="chat-body" id="chatBody">
+                <div class="quick-replies">
+                <button type="button" onclick="sendQuickReply('меню')">Меню</button>
+                <button type="button" onclick="sendQuickReply('бронь')">Бронь</button>
+                <button type="button" onclick="sendQuickReply('адрес')">Адрес</button>
+            </div>
+                <div class="bot-msg">Здравствуйте! Я виртуальный помощник кофейни. Спросите меня про меню, бронь, доставку или адрес.</div>
+            </div>
+            <div class="chat-input-box">
+                <input type="text" id="chatInput" placeholder="Напишите сообщение...">
+                <button id="chatSend">➤</button>
+            </div>
+        </div>
+    </div>
+
+        <script src="script.js"></script>
+</body>
+</html>
